@@ -175,11 +175,13 @@ Contributions are welcome! For major changes, please open an issue first.
 - 🐛 **Bug reports:** [GitHub Issues](https://github.com/nks-hub/rybbit-ts/issues)
 - 🐸 **Rybbit Analytics:** [rybbit.io](https://rybbit.io)
 
-[![GitHub stars](https://img.shields.io/github/stars/nks-hub/rybbit-ts?style=social)](https://github.com/nks-hub/rybbit-ts/stargazers)
-
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
+
+## Star history
+
+[![Star History Chart](https://api.star-history.com/svg?repos=nks-hub/rybbit-ts&type=Date)](https://www.star-history.com/#nks-hub/rybbit-ts&Date)
 
 ---
 
